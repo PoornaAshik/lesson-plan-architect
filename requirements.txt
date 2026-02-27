@@ -4,3 +4,6 @@ google-genai
 reportlab
 python-dotenv
 Pillow
+fastapi
+uvicorn[standard]
+pydantic
